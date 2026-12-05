@@ -1,0 +1,92 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Retter, Talia L.": {
+      "orcid": "0000-0001-6143-0811",
+      "affiliations": [
+        {
+          "name": "Department of Behavioural and Cognitive Sciences, Institute of Cognitive Science &amp; Assessment, University of Luxembourg , Esch-sur-Alzette, Luxembourg"
+        }
+      ]
+    },
+    "Eraßmy, Lucas": {},
+    "Schiltz, Christine": {
+      "orcid": "0000-0002-1055-3878",
+      "affiliations": [
+        {
+          "name": "Department of Behavioural and Cognitive Sciences, Institute of Cognitive Science &amp; Assessment, University of Luxembourg , Esch-sur-Alzette, Luxembourg"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.11048928",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1098/rspb.2024.0589",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2023.07.04.547627",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001189",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001189",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Identifying conceptual neural responses to symbolic numerals",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.80 GB (16 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 15 participants examining conceptual neural responses to parity of symbolic numerals using frequency-tagging with a symmetry/asymmetry design. Arabic numerals (2-9) were presented at 7.5 Hz in 50-s sequences, with odd and even numbers alternating to elicit parity-specific responses at 3.75 Hz. Four stimulus sets of increasing intra-numeral variability and two non-conceptual control conditions were used to dissociate conceptual responses from physical stimulus confounds.",
+  "methods_description": "Arabic numerals (2-9) were presented at 7.5 Hz in 50-s sequences, alternating odd and even numbers to target parity responses at 3.75 Hz. Four stimulus sets differed in variability (from 1 font to 20 drawn, colored exemplars per numeral), and two control conditions used non-conceptual numeral alternations. EEG was recorded with a Biosemi system at 512 Hz and stored as BDF.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency tagging"
+    },
+    {
+      "term": "numerical cognition"
+    },
+    {
+      "term": "parity"
+    },
+    {
+      "term": "symbolic numerals"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "5ecb803a4360927074c20bd16af95dfa637df931ec3bd6453a5fedb54657efcc"
+}
