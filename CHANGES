@@ -1,3 +1,6 @@
+1.0.5 2026-12-06
+  - Updated SourceDatasets[0].Version and README Dryad version from '1' to '7' matching Dryad API / DataCite version 7.
+
 1.0.4 2026-12-06
   - Added bracketed provenance citation [University of Luxembourg ethics review board/panel approval ERP 20-057; Retter et al., 2024, doi:10.1098/rspb.2024.0589] alongside the verbatim EthicsApprovals quote.
 
