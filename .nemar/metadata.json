@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Identifying conceptual neural responses to symbolic numerals",
-  "description": "A raw 68-electrode BioSemi ActiveTwo EEG dataset from 15 healthy adults, recorded to identify conceptual neural responses to symbolic numerals. A fast periodic visual stimulation paradigm (7.5 Hz base rate, 3.75 Hz asymmetry) presented parity alternation across different numeral fonts and drawn forms, alongside small and large physical-difference control conditions. The data are organized in BIDS format and mirror the associated Dryad release.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 standard 10-20 scalp electrodes plus 4 additional occipitotemporal electrodes (PO9, I1, I2, PO10). Twelve experimental conditions were presented in 50 s sequences, three per condition, with triggers marking conditions. Each participant was tested individually with informed consent, under University of Luxembourg ethics approval.",
+  "description": "Raw 68-electrode BioSemi ActiveTwo EEG recordings from 15 healthy adults viewing fast periodic visual stimulation sequences of symbolic numerals. The paradigm was designed to identify conceptual neural responses to numerals, such as parity categorization, relative to physical-difference control conditions. The dataset is a BIDS-formatted mirror of the Dryad release accompanying Retter, Eraßmy & Schiltz (2024).",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 scalp electrodes plus 4 occipitotemporal electrodes (PO9, I1, I2, PO10). Twelve experimental conditions were presented in 50 s sequences, three per condition, at a 7.5 Hz base rate with a 3.75 Hz alternation. Conditions were parity alternation with different fonts, plus small and large physical-difference controls. Triggers were recorded on the Status channel.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,10 @@
       "term": "EEG"
     },
     {
-      "term": "numerals"
+      "term": "fast periodic visual stimulation"
     },
     {
-      "term": "fast periodic visual stimulation"
+      "term": "numerals"
     },
     {
       "term": "parity"
@@ -32,7 +32,9 @@
       "term": "numerical cognition"
     },
     {
-      "term": "frequency tagging"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -76,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "04b95a776d866d7e141f3937b718c368107df1bad77c39fd1d5133b33f469bf0"
+  "source_hash": "cf6c0338e510da54232a1649e3c9ec88a01d62605e442baf649a7db6ce464885"
 }
