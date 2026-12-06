@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Identifying conceptual neural responses to symbolic numerals",
-  "description": "EEG dataset of 15 participants investigating conceptual neural responses to parity in symbolic numerals using frequency-tagging with a symmetry/asymmetry design. Arabic numerals (2-9) were presented at 7.5 Hz in 50-s sequences, alternating odd and even numbers to elicit a parity-specific response at 3.75 Hz. Four stimulus sets of increasing intra-numeral variability and two non-conceptual control conditions were used to dissociate conceptual responses from physical stimulus confounds.",
-  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz. Arabic numerals (2-9) were presented at 7.5 Hz in 50-s sequences, with odd and even numbers alternating to target parity responses at 3.75 Hz. Four stimulus sets differing in variability and two control conditions were tested.",
+  "description": "A raw 68-electrode BioSemi ActiveTwo EEG dataset from 15 healthy adults, recorded to identify conceptual neural responses to symbolic numerals. A fast periodic visual stimulation paradigm (7.5 Hz base rate, 3.75 Hz asymmetry) presented parity alternation across different numeral fonts and drawn forms, alongside small and large physical-difference control conditions. The data are organized in BIDS format and mirror the associated Dryad release.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 standard 10-20 scalp electrodes plus 4 additional occipitotemporal electrodes (PO9, I1, I2, PO10). Twelve experimental conditions were presented in 50 s sequences, three per condition, with triggers marking conditions. Each participant was tested individually with informed consent, under University of Luxembourg ethics approval.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,19 +20,19 @@
       "term": "EEG"
     },
     {
-      "term": "frequency-tagging"
+      "term": "numerals"
     },
     {
-      "term": "numerical cognition"
+      "term": "fast periodic visual stimulation"
     },
     {
       "term": "parity"
     },
     {
-      "term": "symbolic numerals"
+      "term": "numerical cognition"
     },
     {
-      "term": "occipitotemporal cortex"
+      "term": "frequency tagging"
     }
   ],
   "related_identifiers": [
@@ -49,7 +49,7 @@
     {
       "identifier": "10.1101/2023.07.04.547627",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001189",
@@ -76,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1ee114d1b499844ec0c85a551e5aaf2020e1096c6663dc4a063a9b065d83277e"
+  "source_hash": "04b95a776d866d7e141f3937b718c368107df1bad77c39fd1d5133b33f469bf0"
 }
