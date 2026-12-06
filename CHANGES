@@ -1,3 +1,6 @@
+1.0.4 2026-12-06
+  - Added bracketed provenance citation [University of Luxembourg ethics review board/panel approval ERP 20-057; Retter et al., 2024, doi:10.1098/rspb.2024.0589] alongside the verbatim EthicsApprovals quote.
+
 1.0.3 2026-12-06
   - Updated SourceDatasets to official Dryad dataset DOI 10.5061/dryad.1zcrjdg13 (Version '1', CC0-1.0) and added root LICENSE.
   - Normalized sub-05 task-numbershapecutunusedfirstblock to task-numbershape (documenting upstream cropped unused first block in README), populated age_range, sex, and handedness in participants.tsv from upstream README.md, and added task-numbershape_events.json.
