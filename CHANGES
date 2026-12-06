@@ -1,3 +1,8 @@
+1.0.3 2026-12-06
+  - Updated SourceDatasets to official Dryad dataset DOI 10.5061/dryad.1zcrjdg13 (Version '1', CC0-1.0) and added root LICENSE.
+  - Normalized sub-05 task-numbershapecutunusedfirstblock to task-numbershape (documenting upstream cropped unused first block in README), populated age_range, sex, and handedness in participants.tsv from upstream README.md, and added task-numbershape_events.json.
+  - Mapped BioSemi EXG1-EXG4 (PO9, I1, I2, PO10 = 68 active scalp EEG channels) and retyped unconnected EXG5-EXG8 to MISC, populated ActiveTwo / 50 Hz / CMS-DRL sidecar metadata, and cleaned verbatim University of Luxembourg ERP 20-057 ethics statement.
+
 1.0.2 2026-12-06
   - events.tsv: 219881 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
   - events.json: column descriptions added (enrich_events).

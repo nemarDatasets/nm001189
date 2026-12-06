@@ -1,5 +1,29 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant identifier matching upstream NumberShape_S01..S15 BDF files."
+  },
+  "age_range": {
+    "Description": "Approximate 3-year age bracket (in years) reported in upstream README.md to preserve individual confidentiality.",
+    "Levels": {
+      "18-20": "18 to 20 years",
+      "21-23": "21 to 23 years",
+      "24-26": "24 to 26 years",
+      "27-29": "27 to 29 years",
+      "30-32": "30 to 32 years"
+    }
+  },
+  "sex": {
+    "Description": "Participant sex reported in upstream README.md.",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "handedness": {
+    "Description": "Participant handedness reported in upstream README.md.",
+    "Levels": {
+      "R": "right",
+      "L": "left"
+    }
   }
 }

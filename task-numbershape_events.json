@@ -1,20 +1,39 @@
 {
-  "duration": {
-    "LongName": "Event duration",
-    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+  "onset": {
+    "Description": "Event onset in seconds from the start of the BDF recording.",
     "Units": "s"
   },
-  "onset": {
-    "LongName": "Event onset",
-    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+  "duration": {
+    "Description": "Event duration in seconds (0 indicates impulse trigger transition).",
     "Units": "s"
   },
   "sample": {
-    "LongName": "Event sample",
-    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+    "Description": "Zero-based sample index at 512 Hz corresponding to event onset."
   },
   "value": {
-    "LongName": "Event marker value",
-    "Description": "Integer code read from the BioSemi Status channel of the BDF recording: the value of trigger inputs 1-8 (bits 1-8) at each sample where it changed to a non-zero value. Bits 9-16 were constant in the file and are not part of the value."
+    "Description": "BioSemi Status trigger code recorded during the 7.5 Hz / 3.75 Hz FPVS numeral paradigm (per upstream Dryad README.md).",
+    "Levels": {
+      "11": "Condition onset: 1 font — parity alternation (odd vs. even at 3.75 Hz)",
+      "21": "Condition onset: 1 font — small physical-difference control alternation",
+      "31": "Condition onset: 1 font — large physical-difference control alternation",
+      "12": "Condition onset: 10 fonts — parity alternation (odd vs. even at 3.75 Hz)",
+      "22": "Condition onset: 10 fonts — small physical-difference control alternation",
+      "32": "Condition onset: 10 fonts — large physical-difference control alternation",
+      "13": "Condition onset: 10 mixed — parity alternation (odd vs. even at 3.75 Hz)",
+      "23": "Condition onset: 10 mixed — small physical-difference control alternation",
+      "33": "Condition onset: 10 mixed — large physical-difference control alternation",
+      "14": "Condition onset: 20 drawn sets — parity alternation (odd vs. even at 3.75 Hz)",
+      "24": "Condition onset: 20 drawn sets — small physical-difference control alternation",
+      "34": "Condition onset: 20 drawn sets — large physical-difference control alternation",
+      "28": "Raw trigger code in sub-10 corrected upstream to condition 24 (20 drawn — small physical-difference control)",
+      "36": "Raw trigger code in sub-15 corrected upstream to condition 32 (10 fonts — large physical-difference control)",
+      "37": "Raw trigger code in sub-13 corrected upstream to condition 34 (20 drawn — large physical-difference control)",
+      "38": "Raw trigger code in sub-06 corrected upstream to condition 34 (20 drawn — large physical-difference control)",
+      "1": "Intra-trial stimulus / fixation event marker (code 1)",
+      "2": "Intra-trial stimulus / fixation event marker (code 2)",
+      "3": "Intra-trial stimulus / fixation event marker (code 3)",
+      "4": "Intra-trial stimulus / fixation event marker (code 4)",
+      "44": "Participant button-press / sequence marker (code 44)"
+    }
   }
 }

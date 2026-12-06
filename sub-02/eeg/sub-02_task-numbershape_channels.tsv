@@ -1,74 +1,74 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Fp1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-AF7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-AF3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FT7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FC5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FC3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FC1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-C1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-C3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-C5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-T7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-TP7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CP5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CP3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CP1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P9	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-PO7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-PO3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-O1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Iz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Oz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-POz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Pz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CPz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Fpz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Fp2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-AF8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-AF4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-AFz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Fz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-F8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FT8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FC6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FC4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FC2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-FCz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Cz	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-C2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-C4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-C6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-T8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-TP8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CP6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CP4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-CP2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-P10	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-PO8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-PO4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-O2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Status	TRIG	n/a	0.0	104.0	Trigger	512	good	n/a
+Fp1	EEG	uV	n/a	104.0	Active scalp EEG electrode (Fp1)	512	good	n/a
+AF7	EEG	uV	n/a	104.0	Active scalp EEG electrode (AF7)	512	good	n/a
+AF3	EEG	uV	n/a	104.0	Active scalp EEG electrode (AF3)	512	good	n/a
+F1	EEG	uV	n/a	104.0	Active scalp EEG electrode (F1)	512	good	n/a
+F3	EEG	uV	n/a	104.0	Active scalp EEG electrode (F3)	512	good	n/a
+F5	EEG	uV	n/a	104.0	Active scalp EEG electrode (F5)	512	good	n/a
+F7	EEG	uV	n/a	104.0	Active scalp EEG electrode (F7)	512	good	n/a
+FT7	EEG	uV	n/a	104.0	Active scalp EEG electrode (FT7)	512	good	n/a
+FC5	EEG	uV	n/a	104.0	Active scalp EEG electrode (FC5)	512	good	n/a
+FC3	EEG	uV	n/a	104.0	Active scalp EEG electrode (FC3)	512	good	n/a
+FC1	EEG	uV	n/a	104.0	Active scalp EEG electrode (FC1)	512	good	n/a
+C1	EEG	uV	n/a	104.0	Active scalp EEG electrode (C1)	512	good	n/a
+C3	EEG	uV	n/a	104.0	Active scalp EEG electrode (C3)	512	good	n/a
+C5	EEG	uV	n/a	104.0	Active scalp EEG electrode (C5)	512	good	n/a
+T7	EEG	uV	n/a	104.0	Active scalp EEG electrode (T7)	512	good	n/a
+TP7	EEG	uV	n/a	104.0	Active scalp EEG electrode (TP7)	512	good	n/a
+CP5	EEG	uV	n/a	104.0	Active scalp EEG electrode (CP5)	512	good	n/a
+CP3	EEG	uV	n/a	104.0	Active scalp EEG electrode (CP3)	512	good	n/a
+CP1	EEG	uV	n/a	104.0	Active scalp EEG electrode (CP1)	512	good	n/a
+P1	EEG	uV	n/a	104.0	Active scalp EEG electrode (P1)	512	good	n/a
+P3	EEG	uV	n/a	104.0	Active scalp EEG electrode (P3)	512	good	n/a
+P5	EEG	uV	n/a	104.0	Active scalp EEG electrode (P5)	512	good	n/a
+P7	EEG	uV	n/a	104.0	Active scalp EEG electrode (P7)	512	good	n/a
+P9	EEG	uV	n/a	104.0	Active scalp EEG electrode (P9)	512	good	n/a
+PO7	EEG	uV	n/a	104.0	Active scalp EEG electrode (PO7)	512	good	n/a
+PO3	EEG	uV	n/a	104.0	Active scalp EEG electrode (PO3)	512	good	n/a
+O1	EEG	uV	n/a	104.0	Active scalp EEG electrode (O1)	512	good	n/a
+Iz	EEG	uV	n/a	104.0	Active scalp EEG electrode (Iz)	512	good	n/a
+Oz	EEG	uV	n/a	104.0	Active scalp EEG electrode (Oz)	512	good	n/a
+POz	EEG	uV	n/a	104.0	Active scalp EEG electrode (POz)	512	good	n/a
+Pz	EEG	uV	n/a	104.0	Active scalp EEG electrode (Pz)	512	good	n/a
+CPz	EEG	uV	n/a	104.0	Active scalp EEG electrode (CPz)	512	good	n/a
+Fpz	EEG	uV	n/a	104.0	Active scalp EEG electrode (Fpz)	512	good	n/a
+Fp2	EEG	uV	n/a	104.0	Active scalp EEG electrode (Fp2)	512	good	n/a
+AF8	EEG	uV	n/a	104.0	Active scalp EEG electrode (AF8)	512	good	n/a
+AF4	EEG	uV	n/a	104.0	Active scalp EEG electrode (AF4)	512	good	n/a
+AFz	EEG	uV	n/a	104.0	Active scalp EEG electrode (AFz)	512	good	n/a
+Fz	EEG	uV	n/a	104.0	Active scalp EEG electrode (Fz)	512	good	n/a
+F2	EEG	uV	n/a	104.0	Active scalp EEG electrode (F2)	512	good	n/a
+F4	EEG	uV	n/a	104.0	Active scalp EEG electrode (F4)	512	good	n/a
+F6	EEG	uV	n/a	104.0	Active scalp EEG electrode (F6)	512	good	n/a
+F8	EEG	uV	n/a	104.0	Active scalp EEG electrode (F8)	512	good	n/a
+FT8	EEG	uV	n/a	104.0	Active scalp EEG electrode (FT8)	512	good	n/a
+FC6	EEG	uV	n/a	104.0	Active scalp EEG electrode (FC6)	512	good	n/a
+FC4	EEG	uV	n/a	104.0	Active scalp EEG electrode (FC4)	512	good	n/a
+FC2	EEG	uV	n/a	104.0	Active scalp EEG electrode (FC2)	512	good	n/a
+FCz	EEG	uV	n/a	104.0	Active scalp EEG electrode (FCz)	512	good	n/a
+Cz	EEG	uV	n/a	104.0	Active scalp EEG electrode (Cz)	512	good	n/a
+C2	EEG	uV	n/a	104.0	Active scalp EEG electrode (C2)	512	good	n/a
+C4	EEG	uV	n/a	104.0	Active scalp EEG electrode (C4)	512	good	n/a
+C6	EEG	uV	n/a	104.0	Active scalp EEG electrode (C6)	512	good	n/a
+T8	EEG	uV	n/a	104.0	Active scalp EEG electrode (T8)	512	good	n/a
+TP8	EEG	uV	n/a	104.0	Active scalp EEG electrode (TP8)	512	good	n/a
+CP6	EEG	uV	n/a	104.0	Active scalp EEG electrode (CP6)	512	good	n/a
+CP4	EEG	uV	n/a	104.0	Active scalp EEG electrode (CP4)	512	good	n/a
+CP2	EEG	uV	n/a	104.0	Active scalp EEG electrode (CP2)	512	good	n/a
+P2	EEG	uV	n/a	104.0	Active scalp EEG electrode (P2)	512	good	n/a
+P4	EEG	uV	n/a	104.0	Active scalp EEG electrode (P4)	512	good	n/a
+P6	EEG	uV	n/a	104.0	Active scalp EEG electrode (P6)	512	good	n/a
+P8	EEG	uV	n/a	104.0	Active scalp EEG electrode (P8)	512	good	n/a
+P10	EEG	uV	n/a	104.0	Active scalp EEG electrode (P10)	512	good	n/a
+PO8	EEG	uV	n/a	104.0	Active scalp EEG electrode (PO8)	512	good	n/a
+PO4	EEG	uV	n/a	104.0	Active scalp EEG electrode (PO4)	512	good	n/a
+O2	EEG	uV	n/a	104.0	Active scalp EEG electrode (O2)	512	good	n/a
+EXG1	EEG	uV	n/a	104.0	External active scalp electrode PO9 (68-electrode extended 10-20 montage)	512	good	n/a
+EXG2	EEG	uV	n/a	104.0	External active scalp electrode I1 (68-electrode extended 10-20 montage)	512	good	n/a
+EXG3	EEG	uV	n/a	104.0	External active scalp electrode I2 (68-electrode extended 10-20 montage)	512	good	n/a
+EXG4	EEG	uV	n/a	104.0	External active scalp electrode PO10 (68-electrode extended 10-20 montage)	512	good	n/a
+EXG5	MISC	uV	n/a	104.0	Unconnected BioSemi ActiveTwo external channel	512	good	n/a
+EXG6	MISC	uV	n/a	104.0	Unconnected BioSemi ActiveTwo external channel	512	good	n/a
+EXG7	MISC	uV	n/a	104.0	Unconnected BioSemi ActiveTwo external channel	512	good	n/a
+EXG8	MISC	uV	n/a	104.0	Unconnected BioSemi ActiveTwo external channel	512	good	n/a
+Status	TRIG	n/a	n/a	104.0	BioSemi Status trigger channel	512	good	n/a

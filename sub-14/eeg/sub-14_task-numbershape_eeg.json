@@ -1,18 +1,20 @@
 {
   "TaskName": "numbershape",
-  "Manufacturer": "Biosemi",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 512.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 2438.998046875,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 72,
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20 (64 standard scalp electrodes + external active PO9, I1, I2, PO10 on EXG1-EXG4)",
+  "EEGChannelCount": 68,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Fast periodic visual stimulation (FPVS) symmetry/asymmetry frequency-tagging paradigm presenting Arabic numerals (2-9) at 7.5 Hz in 50 s sequences (with 3.75 Hz odd/even parity or physical-difference control alternations across 1 font, 10 fonts, 10 mixed, and 20 drawn stimulus sets) while participants detected orthogonal fixation-cross color changes.",
+  "ManufacturersModelName": "ActiveTwo"
 }

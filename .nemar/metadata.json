@@ -7,22 +7,12 @@
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
-    "Retter, Talia L.": {
-      "orcid": "0000-0001-6143-0811",
-      "affiliations": [
-        {
-          "name": "Department of Behavioural and Cognitive Sciences, Institute of Cognitive Science &amp; Assessment, University of Luxembourg , Esch-sur-Alzette, Luxembourg"
-        }
-      ]
+    "Talia L. Retter": {
+      "orcid": "0000-0001-6143-0811"
     },
-    "Eraßmy, Lucas": {},
-    "Schiltz, Christine": {
-      "orcid": "0000-0002-1055-3878",
-      "affiliations": [
-        {
-          "name": "Department of Behavioural and Cognitive Sciences, Institute of Cognitive Science &amp; Assessment, University of Luxembourg , Esch-sur-Alzette, Luxembourg"
-        }
-      ]
+    "Lucas Eraßmy": {},
+    "Christine Schiltz": {
+      "orcid": "0000-0002-1055-3878"
     }
   },
   "keywords": [
@@ -47,7 +37,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.11048928",
+      "identifier": "10.5061/dryad.1zcrjdg13",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },

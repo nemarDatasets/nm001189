@@ -4,24 +4,25 @@
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
-    "Retter, Talia L.",
-    "Eraßmy, Lucas",
-    "Schiltz, Christine"
+    "Talia L. Retter",
+    "Lucas Eraßmy",
+    "Christine Schiltz"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.11048928",
-      "URL": "https://zenodo.org/records/11048928"
+      "DOI": "10.5061/dryad.1zcrjdg13",
+      "URL": "https://doi.org/10.5061/dryad.1zcrjdg13",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1098/rspb.2024.0589",
-    "https://zenodo.org/records/11048928",
+    "https://doi.org/10.5061/dryad.1zcrjdg13",
     "https://doi.org/10.1101/2023.07.04.547627"
   ],
   "EthicsApprovals": [
-    "Ethics Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki). Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki)."
+    "Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki)."
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite Retter, Eraßmy, & Schiltz (2024, Proc. R. Soc. B, https://doi.org/10.1098/rspb.2024.0589) and the Dryad dataset (https://doi.org/10.5061/dryad.1zcrjdg13)."
 }

@@ -1,16 +1,16 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
+participant_id	age_range	sex	handedness
+sub-01	24-26	F	R
+sub-02	21-23	M	L
+sub-03	30-32	F	R
+sub-04	27-29	F	R
+sub-05	18-20	F	R
+sub-06	24-26	F	R
+sub-07	24-26	F	R
+sub-08	21-23	F	R
+sub-09	21-23	F	R
+sub-10	18-20	F	R
+sub-11	18-20	F	R
+sub-12	21-23	M	R
+sub-13	24-26	F	R
+sub-14	18-20	F	R
+sub-15	21-23	F	L

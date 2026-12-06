@@ -1,38 +1,20 @@
 # Identifying conceptual neural responses to symbolic numerals
 
-## What this dataset is
+## Overview
 
-BIDS (raw) EEG dataset: Identifying conceptual neural responses to symbolic numerals. This deposit contains 15 participant(s); 15 EEG recording(s); task(s): numbershape, numbershapecutunusedfirstblock. Source record: https://zenodo.org/records/11048928.
-The goal of measuring conceptual processing in numerical cognition is distanced by the possibility that neural responses to symbolic numerals are influenced by physical stimulus confounds. Here, we targeted conceptual responses to parity (even vs. odd), using electroencephalographic (EEG) frequency-tagging with a symmetry/asymmetry design. Arabic numerals (2–9) were presented at 7.5 Hz in 50-s sequences; odd and even numbers were alternated to target differential, “asymmetry” responses to parity at 3.75 Hz (7.5 Hz/2). Parity responses were probed with four different stimulus sets, increasing in intra-numeral stimulus variability, and with two control conditions comprised of non-conceptual numeral alternations. Significant asymmetry responses were found over the occipitotemporal cortex to all conditions, even for the arbitrary controls. The large physical-differences control condition elicited the largest response in the stimulus set with the lowest level of variability (1 font). Only in the stimulus set with the highest level of variability (20 drawn, colored exemplars/numeral) did the response to parity surpass both control conditions. These findings show that physical differences
+Raw `68`-electrode BioSemi ActiveTwo BIDS-EEG dataset (`BIDS 1.10.0`, `DatasetType: raw`, `.bdf` at `512.0 Hz`) mirroring the Dryad data release (`https://doi.org/10.5061/dryad.1zcrjdg13`, `Version 1`, `CC0-1.0`) accompanying Retter, Eraßmy, & Schiltz (2024, *Proceedings of the Royal Society B: Biological Sciences*, `291`:`20240589`, `https://doi.org/10.1098/rspb.2024.0589`; preprint `https://doi.org/10.1101/2023.07.04.547627`).
 
-This BIDS dataset contains 15 recordings (15 BDF) from 15 subject labels, 10.1 h of data in total (measured from the file headers).
+- **Participants (`15` of `15` study & Dryad subjects, none excluded):** `15` healthy adults (`sub-01` through `sub-15`, matching upstream `NumberShape_S01`–`S15`; `13` female, `2` male; `13` right-handed, `2` left-handed; `3`-year age brackets `18-20` to `30-32` years populated in `participants.tsv` from upstream `README.md`).
+- **Recordings and task naming (`15` BDFs, `10.116936` hours total):** `1` continuous BioSemi `.bdf` recording per participant (`sub-01`..`sub-15`, `task-numbershape`), all `15` accompanied by `*_events.tsv` (`task-numbershape_events.json`). Upstream file `NumberShape_S05_cutUnusedFirstBlock.bdf` (`sub-05`) had its unused initial block (recorded without glasses) cropped upstream (`263`–`3017 s`) and is named `sub-05_task-numbershape_eeg.bdf` under the unified `task-numbershape` entity.
 
+## EEG acquisition, channel layout, and condition triggers
 
-## Citation and contact
+- **Hardware & channels (`512.0 Hz`, University of Luxembourg, `50 Hz` mains):** Recorded on a **BioSemi ActiveTwo** system (`CMS/DRL` reference/ground loop, `104 Hz` hardware anti-aliasing filter) using `68` active scalp electrodes (`64` standard `10-20` scalp channels `Fp1`..`O2` plus `4` occipitotemporal/inion active electrodes `PO9`, `I1`, `I2`, `PO10` recorded on `EXG1`–`EXG4`, typed `EEG`), `4` unconnected external channels (`EXG5`–`EXG8`, typed `MISC`), and `1` `Status` trigger channel (`TRIG`).
+- **Condition triggers (`12` experimental conditions, `3` x `50 s` sequences per condition at `7.5 Hz` base / `3.75 Hz` asymmetry):** `11`–`14` = parity alternation (`1 font`, `10 fonts`, `10 mixed`, `20 drawn`), `21`–`24` = small physical-difference control, `31`–`34` = large physical-difference control. As documented in the upstream `README.md`, raw BDF files preserve four single-trial trigger codes corrected during upstream preprocessing (`sub-06`: `38->34`; `sub-10`: `28->24` plus one missing `21` trigger at `1229.0879 s`; `sub-13`: `37->34`; `sub-15`: `36->32`). Stimulus `.jpg` images (`Stimuli.zip`) remain at `https://doi.org/10.5061/dryad.1zcrjdg13`.
 
-Retter, Talia L., Eraßmy, Lucas, Schiltz, Christine. "Identifying conceptual neural responses to symbolic numerals". https://zenodo.org/records/11048928. This deposit is a signal-identical BIDS conversion of that release.
+## Citation, licence, and ethics (`2026-12-06`)
 
-## Source
-Upstream record: Identifying conceptual neural responses to symbolic numerals, https://doi.org/10.5281/zenodo.11048928 (CC0-1.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1098/rspb.2024.0589
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 15 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
-
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 1 .md file(s); everything in the 2 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethics Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki). Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki).
-
-## At a glance
-
-- 15 participant(s); 15 EEG recording(s); task(s): numbershape, numbershapecutunusedfirstblock; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+- **Source dataset (`SourceDatasets`):** Talia L. Retter, Lucas Eraßmy, & Christine Schiltz (2024). *Identifying conceptual neural responses to symbolic numerals* (`Version 1`). Dryad, `https://doi.org/10.5061/dryad.1zcrjdg13`.
+- **Associated publications:** Retter, T. L., Eraßmy, L., & Schiltz, C. (2024). *Proc. R. Soc. B*, `291`:`20240589`, `https://doi.org/10.1098/rspb.2024.0589`; preprint `https://doi.org/10.1101/2023.07.04.547627`.
+- **Licence:** `CC0-1.0` (CC0 1.0 Universal Public Domain Dedication; see `LICENSE`).
+- **Ethics approvals (`EthicsApprovals`):** `"Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki)."` (verbatim from the Ethics statement of Retter et al., 2024, `https://doi.org/10.1098/rspb.2024.0589`).
