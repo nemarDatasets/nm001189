@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Identifying conceptual neural responses to symbolic numerals",
-  "description": "Raw 68-electrode BioSemi ActiveTwo EEG recordings from 15 healthy adults viewing fast periodic visual stimulation sequences of symbolic numerals. The paradigm was designed to identify conceptual neural responses to numerals, such as parity categorization, relative to physical-difference control conditions. The dataset is a BIDS-formatted mirror of the Dryad release accompanying Retter, Eraßmy & Schiltz (2024).",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 scalp electrodes plus 4 occipitotemporal electrodes (PO9, I1, I2, PO10). Twelve experimental conditions were presented in 50 s sequences, three per condition, at a 7.5 Hz base rate with a 3.75 Hz alternation. Conditions were parity alternation with different fonts, plus small and large physical-difference controls. Triggers were recorded on the Status channel.",
+  "description": "Raw 68-electrode BioSemi EEG recordings from 15 healthy adults viewing fast periodic sequences of symbolic numerals, used to identify conceptual neural responses such as parity alternation. Conditions included parity alternation with different font sets and physical-difference controls, presented at a 7.5 Hz base rate with a 3.75 Hz asymmetry. The dataset mirrors the Dryad release accompanying Retter, Eraßmy & Schiltz (2024).",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 standard scalp electrodes plus 4 occipitotemporal electrodes (PO9, I1, I2, PO10). Twelve experimental conditions were presented in 50 s sequences, three sequences per condition, with condition triggers recorded on the Status channel.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,10 @@
       "term": "EEG"
     },
     {
-      "term": "fast periodic visual stimulation"
+      "term": "numerals"
     },
     {
-      "term": "numerals"
+      "term": "fast periodic visual stimulation"
     },
     {
       "term": "parity"
@@ -78,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "cf6c0338e510da54232a1649e3c9ec88a01d62605e442baf649a7db6ce464885"
+  "source_hash": "4356d91608640d6e47c44b68dbc8fa90b30750149d6ad3d3590e19ba94bf5b3d"
 }
