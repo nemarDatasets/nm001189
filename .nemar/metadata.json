@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Identifying conceptual neural responses to symbolic numerals",
-  "description": "Raw 68-electrode BioSemi ActiveTwo EEG recordings from 15 healthy adults viewing fast periodic visual stimulation sequences of symbolic numerals, designed to identify conceptual neural responses to numerals such as parity categorization. The dataset has 12 experimental conditions, including parity alternation with varied fonts and physical-difference controls. Sequences were presented at a 7.5 Hz base rate with a 3.75 Hz alternation. The BIDS dataset mirrors the Dryad release accompanying Retter, Eraßmy, & Schiltz (2024).",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 scalp electrodes plus 4 occipitotemporal electrodes (PO9, I1, I2, PO10) and 4 unconnected external channels. Each participant completed one continuous recording. Each of 12 conditions was presented in 3 sequences of 50 s, with a 7.5 Hz base rate and a 3.75 Hz asymmetry. Conditions were coded by trigger values.",
+  "description": "Raw 68-channel BioSemi ActiveTwo EEG recordings from 15 healthy adults viewing sequences of symbolic numerals, designed to identify conceptual neural responses to numerals using fast periodic visual stimulation. Conditions include parity alternation with different fonts and drawn numerals, plus physical-difference controls, presented at 7.5 Hz base and 3.75 Hz alternation rates. The dataset mirrors the Dryad release accompanying Retter, Eraßmy and Schiltz (2024).",
+  "methods_description": "Continuous EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 scalp electrodes plus 4 additional occipitotemporal electrodes (PO9, I1, I2, PO10). There were 12 experimental conditions, each with 3 sequences of 50 s, presented at a 7.5 Hz base rate with a 3.75 Hz parity alternation. Trigger codes mark the conditions.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,15 +26,13 @@
       "term": "numerals"
     },
     {
-      "term": "parity"
-    },
-    {
       "term": "numerical cognition"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "parity"
+    },
+    {
+      "term": "symbolic number processing"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "59444cf820755c37eaf1ef3ce332061ad54940ebb565e7c8d7440e2c2e34838f"
+  "source_hash": "fee9f28408bc1701776f49824f2417bfa9c895c92a06507ca54576ea22f3ddcb"
 }
