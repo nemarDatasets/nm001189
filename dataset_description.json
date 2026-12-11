@@ -24,5 +24,6 @@
     "Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki). [University of Luxembourg ethics review board/panel approval ERP 20-057; Retter et al., 2024, doi:10.1098/rspb.2024.0589]"
   ],
   "Version": "1.0.6",
-  "HowToAcknowledge": "Please cite Retter, Eraßmy, & Schiltz (2024, Proc. R. Soc. B, https://doi.org/10.1098/rspb.2024.0589) and the Dryad dataset (https://doi.org/10.5061/dryad.1zcrjdg13)."
+  "HowToAcknowledge": "Please cite Retter, Eraßmy, & Schiltz (2024, Proc. R. Soc. B, https://doi.org/10.1098/rspb.2024.0589) and the Dryad dataset (https://doi.org/10.5061/dryad.1zcrjdg13).",
+  "DatasetDOI": "10.82901/nemar.nm001189"
 }
