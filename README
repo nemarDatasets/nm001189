@@ -12,9 +12,13 @@ Raw `68`-electrode BioSemi ActiveTwo BIDS-EEG dataset (`BIDS 1.10.0`, `DatasetTy
 - **Hardware & channels (`512.0 Hz`, University of Luxembourg, `50 Hz` mains):** Recorded on a **BioSemi ActiveTwo** system (`CMS/DRL` reference/ground loop, `104 Hz` hardware anti-aliasing filter) using `68` active scalp electrodes (`64` standard `10-20` scalp channels `Fp1`..`O2` plus `4` occipitotemporal/inion active electrodes `PO9`, `I1`, `I2`, `PO10` recorded on `EXG1`–`EXG4`, typed `EEG`), `4` unconnected external channels (`EXG5`–`EXG8`, typed `MISC`), and `1` `Status` trigger channel (`TRIG`).
 - **Condition triggers (`12` experimental conditions, `3` x `50 s` sequences per condition at `7.5 Hz` base / `3.75 Hz` asymmetry):** `11`–`14` = parity alternation (`1 font`, `10 fonts`, `10 mixed`, `20 drawn`), `21`–`24` = small physical-difference control, `31`–`34` = large physical-difference control. As documented in the upstream `README.md`, raw BDF files preserve four single-trial trigger codes corrected during upstream preprocessing (`sub-06`: `38->34`; `sub-10`: `28->24` plus one missing `21` trigger at `1229.0879 s`; `sub-13`: `37->34`; `sub-15`: `36->32`). Stimulus `.jpg` images (`Stimuli.zip`) remain at `https://doi.org/10.5061/dryad.1zcrjdg13`.
 
-## Citation, licence, and ethics (`2026-12-06`)
+## Citation, licence, and ethics (`2026-12-11`)
 
 - **Source dataset (`SourceDatasets`):** Talia L. Retter, Lucas Eraßmy, & Christine Schiltz (2024). *Identifying conceptual neural responses to symbolic numerals* (`Version 7`). Dryad, `https://doi.org/10.5061/dryad.1zcrjdg13`.
 - **Associated publications:** Retter, T. L., Eraßmy, L., & Schiltz, C. (2024). *Proc. R. Soc. B*, `291`:`20240589`, `https://doi.org/10.1098/rspb.2024.0589`; preprint `https://doi.org/10.1101/2023.07.04.547627`.
 - **Licence:** `CC0-1.0` (CC0 1.0 Universal Public Domain Dedication; see `LICENSE`).
 - **Ethics approvals (`EthicsApprovals`):** `"Each participant was tested individually, following signed, informed consent, with procedures approved by the Ethical Review Panel of the University of Luxembourg (ERP 20-057), and consistent with the Code of Ethics of the World Medical Association (Declaration of Helsinki)."` (verbatim from the Ethics statement of Retter et al., 2024, `https://doi.org/10.1098/rspb.2024.0589`).
+
+## Derivatives
+
+- `derivatives/neuralreport/`: Automated 4-file signal quality-control summary (`report.html` self-contained inline SVG, `summary.json`, `dataset_description.json`, `README.md`) generated with `NeuralReport`; covered under the repository `CC0-1.0` dedication.

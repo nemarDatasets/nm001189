@@ -74,7 +74,9 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],

@@ -1,3 +1,7 @@
+1.0.6 2026-12-11
+  - Replaced short notice in LICENSE with the official CC0-1.0 Universal legalcode text (answering NEMAR review UID 222964) so automated license matching resolves CC0-1.0, while retaining CC0-1.0 and Dryad DOI 10.5061/dryad.1zcrjdg13 (Version '7') in dataset_description.json.
+  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary and .gitattributes keeping HTML, JSON, TSV, Markdown and text metadata files in regular Git. No EEG recordings changed.
+
 1.0.5 2026-12-06
   - Updated SourceDatasets[0].Version and README Dryad version from '1' to '7' matching Dryad API / DataCite version 7.
 
@@ -23,4 +27,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Identifying conceptual neural responses to symbolic numerals (DOI 10.5281/zenodo.11048928): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Identifying conceptual neural responses to symbolic numerals (DOI 10.5281/zenodo.11048928): recordings converted preserving sample values.
